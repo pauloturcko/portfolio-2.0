@@ -82,12 +82,12 @@
   {
     "name": "Nimbus.Cloud",
     "description": "Cloud storage com criptografia ponta a ponta para profissionais de tecnologia, construída com microsserviços em C#/.NET e Go.",
-    "details": "O Nimbus.Cloud é uma plataforma de armazenamento de arquivos em nuvem pensada para profissionais de tecnologia, apoiada em três pilares: segurança, criptografia ponta a ponta e alta performance. A proposta inclui uploads em blocos paralelos para arquivos grandes, versionamento, lixeira, compartilhamento com permissões e links com expiração, além de auditoria e processamento assíncrono. A arquitetura segue DDD com microsserviços em C#/.NET e um serviço de transferência em Go. É um projeto de estudos e portfólio, sem fins comerciais, ainda em fase de planejamento — as funcionalidades descritas representam o escopo planejado.",
+    "details": "O Nimbus.Cloud é uma plataforma de armazenamento de arquivos em nuvem pensada para profissionais de tecnologia, apoiada em três pilares: segurança, criptografia ponta a ponta e alta performance. A proposta inclui uploads em blocos paralelos para arquivos grandes, versionamento, lixeira, compartilhamento com permissões e links com expiração, além de auditoria e processamento assíncrono. A arquitetura segue DDD com microsserviços em C#/.NET e um serviço de transferência em Go.",
     "url": null,
     "repositories": [],
     "media": [],
-    "technologies": ["C#", ".NET", "Go", "PostgreSQL", "MongoDB", "Redis", "RabbitMQ", "Docker", "Railway"],
-    "status": "em planejamento",
+    "technologies": ["C#", ".NET", "Go", "PostgreSQL", "MongoDB", "Redis", "RabbitMQ", "Docker"],
+    "status": "em desenvolvimento",
     "type": "Conceito"
   },
   {
@@ -98,7 +98,7 @@
     "repositories": [],
     "media": [],
     "technologies": ["React", "TypeScript", "Tailwind CSS"],
-    "status": "em planejamento",
+    "status": "em desenvolvimento",
     "type": "Projeto pessoal"
   }
 ]
